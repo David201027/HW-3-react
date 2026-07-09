@@ -1,0 +1,90 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7f6;
+  padding: 20px;
+}
+
+.profile {
+  background: white;
+  width: 300px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.avatar { width: 100px; border-radius: 50%; }
+
+.stats {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.friend-list { list-style: none; padding: 0; width: 300px; }
+
+.item {
+  display: flex;
+  align-items: center;
+  background: white;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.item-stats{
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  color: white;
+  border-radius: 4px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  background: white;
+}
+
+.label, .percentage{
+  color: black;
+}
+
+.name { margin-left: 10px; font-weight: bold; }
+
+.stat-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  color: white;
+  border-radius: 4px;
+}
+
+.transaction-history {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.transaction-history thead { background: #00bcd4; color: white; }
+
+.transaction-history th, .transaction-history td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.transaction-history tr:hover { background: #f1f1f1; }
